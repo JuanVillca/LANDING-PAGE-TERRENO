@@ -1,0 +1,40 @@
+*{
+            margin: 10px;
+        }
+        a:link, a:visited {
+  background-color: #1e8023;
+  color: white;
+  padding: 14px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+a:hover, a:active {
+  background-color: rgb(133, 223, 133);
+}
+nav {
+    text-align: center;
+}
+    h1 {
+        background-color: #d4963a;
+        text-align: center;
+    }
+    img {
+  display: block;
+  margin: 0 auto;
+}
+article {
+    background-color: rgb(48, 202, 112);
+}
+body {
+    background-color: burlywood;
+}
+footer {
+  background-color: #0b6623;      
+  color: white;                   
+  text-align: center;             
+  padding: 20px 10px;            
+  border-top: 3px solid #4CAF50;
+  font-family: Arial, sans-serif; 
+}
